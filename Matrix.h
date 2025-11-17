@@ -16,6 +16,8 @@ public:
      ~Matrix();
      int getRows();
      int getColumns();
+     int** getPointer() const;
+     int** getPointer();
      void init();
      void print();
      void set(int row,int col,int number);

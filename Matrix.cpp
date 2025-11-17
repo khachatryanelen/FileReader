@@ -67,6 +67,13 @@
         int Matrix::getColumns(){
             return m_columns;
         }
+        int** Matrix::getPointer() const{
+            return m_matrix;
+        }
+        int** Matrix::getPointer() {
+            return m_matrix;
+        }
+
         void Matrix::allocateMemory(){
             m_matrix=new int*[m_rows];
             for(int i=0;i<m_rows;i++){
