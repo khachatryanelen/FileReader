@@ -13,6 +13,9 @@ public:
     Matrix();
     Matrix(const Matrix& other);
     Matrix& operator =(const Matrix& other);
+    Matrix& operator =(Matrix&& other);
+    Matrix(Matrix&& other);
+
      ~Matrix();
      int getRows();
      int getColumns();

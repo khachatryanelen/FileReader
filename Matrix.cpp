@@ -52,6 +52,28 @@
             }
             return *this;
         }
+        Matrix::Matrix(Matrix&& other){
+            m_rows=other.m_rows;
+            m_columns=other.m_columns;
+            m_matrix=other.m_matrix;
+
+            m_rows=0;
+            m_columns=0;
+            m_matrix=nullptr;
+
+        }
+        Matrix& Matrix::operator =(Matrix&& other){
+            if(this!=&other){
+                m_rows=other.m_rows;
+                m_columns=other.m_columns;
+                m_matrix=other.m_matrix;
+
+                m_rows=0;
+                m_columns=0;
+                m_matrix=nullptr;
+            }
+            return *this;
+        }
         Matrix::~Matrix(){
             for(int i=0;i<m_rows;i++){
                 delete[] m_matrix[i];

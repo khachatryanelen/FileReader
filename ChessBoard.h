@@ -8,8 +8,9 @@ public:
 ChessBoard();
 ChessBoard(const ChessBoard& other);
 ChessBoard& operator=(const ChessBoard& other);
+ChessBoard(ChessBoard&& other);
+ChessBoard& operator =(ChessBoard&& other);
 ~ChessBoard();
-
 
 };
 

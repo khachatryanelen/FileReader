@@ -23,6 +23,13 @@ ChessBoard& ChessBoard::operator=(const ChessBoard& other) {
     }
     return *this;
 }
+    ChessBoard::ChessBoard(ChessBoard&& other): Matrix(std::move(other)){ }
+    ChessBoard& ChessBoard::operator =(ChessBoard&& other){
+        if(this!=&other){
+            Matrix::operator=(std::move(other));
+        }
+        return *this;
+    }
 
 ChessBoard::~ChessBoard(){}
 
